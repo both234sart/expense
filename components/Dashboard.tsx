@@ -95,7 +95,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ transactions, onAddClick, 
       {/* Add New Transaction Button */}
       <button
         onClick={onAddClick}
-        className="w-[20%] min-w-fit bg-cash-600 hover:bg-cash-700 text-white py-3 px-6 rounded-xl text-base font-medium transition-all shadow-sm shadow-cash-200 hover:shadow-md flex items-center justify-center gap-2 group"
+        className="w-[20%] min-w-fit bg-red-600 hover:bg-red-700 text-white py-3 px-6 rounded-xl text-base font-medium transition-all shadow-sm shadow-red-200 hover:shadow-md flex items-center justify-center gap-2 group"
       >
         <Plus size={20} className="group-hover:scale-110 transition-transform" /> 
         Add Expense
